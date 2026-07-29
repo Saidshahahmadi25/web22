@@ -1482,3 +1482,242 @@ button {
         width: 165px;
     }
 }
+
+
+
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 14px 0;
+    background-color: #f8f9ff;
+}
+
+.navbar {
+    display: flex;
+    min-height: 76px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 18px 0 24px;
+    border: 1px solid #e5e7f0;
+    border-radius: 22px;
+    background-color: #ffffff;
+    box-shadow: 0 14px 40px rgba(24, 31, 56, 0.08);
+}
+
+/* Brand */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.brand-icon {
+    display: grid;
+    width: 43px;
+    height: 43px;
+    place-items: center;
+    border-radius: 14px 6px 14px 6px;
+    color: #ffffff;
+    background: linear-gradient(135deg, #7357ff, #3b82f6);
+    box-shadow: 0 10px 24px rgba(100, 78, 255, 0.28);
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.brand-text strong {
+    color: #171c2f;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.brand-text small {
+    margin-top: 5px;
+    color: #9097a8;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+/* Navigation links */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px;
+    border-radius: 14px;
+    background-color: #f5f6fb;
+    list-style: none;
+}
+
+.nav-links a {
+    display: inline-block;
+    padding: 10px 15px;
+    border-radius: 10px;
+    color: #626a7d;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #6046e8;
+    background-color: #ffffff;
+}
+
+.nav-links a.active {
+    color: #ffffff;
+    background-color: #171c2f;
+    box-shadow: 0 7px 17px rgba(23, 28, 47, 0.18);
+}
+
+/* Right side */
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.contact-link {
+    color: #50586b;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.contact-link:hover {
+    color: #6046e8;
+}
+
+.nav-cta {
+    display: inline-flex;
+    min-height: 46px;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 0 18px;
+    border-radius: 13px;
+    color: #ffffff;
+    background: linear-gradient(135deg, #7357ff, #4e77ec);
+    box-shadow: 0 11px 24px rgba(100, 78, 255, 0.25);
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.nav-cta span {
+    display: grid;
+    width: 25px;
+    height: 25px;
+    place-items: center;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.18);
+    transition: 0.3s ease;
+}
+
+.nav-cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 30px rgba(100, 78, 255, 0.34);
+}
+
+.nav-cta:hover span {
+    transform: translateX(3px);
+}
+
+/* Mobile menu button */
+
+.menu-button {
+    display: none;
+    width: 42px;
+    height: 42px;
+    padding: 10px;
+    border: none;
+    border-radius: 11px;
+    background-color: #f2f3f8;
+}
+
+.menu-button span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    margin: 4px 0;
+    border-radius: 10px;
+    background-color: #252b3e;
+}
+
+/* Tablet */
+
+@media (max-width: 950px) {
+    .nav-links {
+        display: none;
+    }
+
+    .menu-button {
+        display: block;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .header {
+        padding: 10px 0;
+    }
+
+    .navbar {
+        min-height: 66px;
+        padding: 0 12px 0 15px;
+        border-radius: 17px;
+    }
+
+    .brand-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 17px;
+    }
+
+    .brand-text strong {
+        font-size: 16px;
+    }
+
+    .brand-text small {
+        display: none;
+    }
+
+    .contact-link {
+        display: none;
+    }
+
+    .nav-cta {
+        min-height: 40px;
+        padding: 0 12px;
+        font-size: 11px;
+    }
+
+    .nav-cta span {
+        width: 22px;
+        height: 22px;
+    }
+
+    .menu-button {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+@media (max-width: 430px) {
+    .nav-cta {
+        display: none;
+    }
+}
